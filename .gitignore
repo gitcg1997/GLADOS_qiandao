@@ -1,0 +1,17 @@
+# 本地凭据，绝对不要提交
+gh_token.txt
+*_token*.txt
+.env
+.env.*
+*credentials*
+
+# 从浏览器导出的 Cookie 明文与临时数据库
+cookies_found.json
+ck_*.db
+*.db
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
